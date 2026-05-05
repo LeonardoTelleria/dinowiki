@@ -1,0 +1,197 @@
+body {
+    background-color: #002147;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #004080 0%, #002147 70%) ;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/*Barra de navegacion xd*/
+.bar {
+    background-color: #002147;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 50px;
+    font-size: 12px;
+}
+
+.bar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: opacity 0.3s;
+}
+
+.bar a:hover {
+    opacity: 0.7;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: #37786f;
+    border-bottom: 1px solid #122376;
+    position: relative;
+}
+
+.logo img {
+    height: 60px;
+    display: block;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.main-nav ul li {
+    position: relative;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #16dfd1;
+    padding: 10px 15px;
+    display: inline-block;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s, color 0.3s;
+}
+/*animacion de la barra*/
+.main-nav ul li a:hover {
+    border-bottom: 3px solid black;
+    color: #000;
+}
+
+.main-nav ul li .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1a1a11;
+    min-width: 200px;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 10px 0;
+    z-index: 9999;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+}
+
+
+.main-nav ul li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content li a {
+    color: white !important;
+    padding: 10px 20px !important;
+    display: block !important;
+    font-size: 13px !important;
+    font-weight: normal !important;
+    text-transform: none !important;
+    border-bottom: none !important;
+    transition: background 0.3s !important;
+}
+
+.dropdown-content li a:hover {
+    background-color: #333 !important;
+    border-bottom: none !important;
+}
+
+.acciones-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 22px;
+    color: #070964;
+}
+
+.icono-buscar, .menu {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icono-buscar:hover, .menu:hover {
+    transform: scale(1.1);
+}
+
+.titulo {
+    text-align: center;
+    padding-bottom: 40px;
+    color: #c1a60c;
+}
+
+main {
+    margin: 20px auto;
+    max-width: 90vw;
+    line-height: 1.5;
+    color: #FFFFFF;
+}
+
+.intro p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.contenedor-fichas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 40px 50px;
+    flex-wrap: wrap; /*ajustar en moviles*/
+    max-width: 1400px; /* Evita que las fichas se estiren demasiado en pantallas gigantes */
+    margin: 0 auto;
+}
+
+.ficha-especie {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid #380707;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease; /* Para que el movimiento y el borde sean fluidos */
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.ficha-especie:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2); /*Animacion para cuando se ponga el mouse encima*/
+    border-color: #a52a2a;
+}
+
+.ficha-especie img {
+    width: 100%;
+    height: 280px; /* Altura fija para que todas las fichas midan lo mismo */
+    object-fit: contain; /* Esto recorta la imagen para que llene el espacio sin deformarse */
+    border-radius: 4px;
+}
+
+.ficha-especie h3 {
+    margin: 15px 0 10px;
+    color: #8b0000;
+}
+
+.enlace-ficha {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.ficha-especie {
+    cursor: pointer; /* Cambia el cursor a una mano para indicar que es un link */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
