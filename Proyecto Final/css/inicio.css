@@ -91,7 +91,7 @@ body {
 .main-nav ul li.dropdown:hover .dropdown-content {
     display: block;
 }
-
+/*maldito important maldito html*/
 .dropdown-content li a {
     color: white !important;
     padding: 10px 20px !important;
@@ -160,7 +160,7 @@ main {
     border-radius: 8px;
     padding: 20px;
     text-align: center;
-    transition: all 0.3s ease; /* Para que el movimiento y el borde sean fluidos */
+    transition: all 0.3s ease; /* Para que el movimiento y el borde sean fluidos xd */
     cursor: pointer;
     width: 100%;
     margin-bottom: 20px;
@@ -191,7 +191,7 @@ main {
 }
 
 .ficha-especie {
-    cursor: pointer; /* Cambia el cursor a una mano para indicar que es un link */
+    cursor: pointer; /* Cambia el cursor a una mano para indicar que es un link asi como los videos de youtube */
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
