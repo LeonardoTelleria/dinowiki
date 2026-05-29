@@ -1,0 +1,184 @@
+body {
+    background-color: #002147;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #004080 0%, #002147 70%) ;
+    background-size: cover;
+    overflow-x: hidden;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.contenedor-principal {
+    max-width: 90%;
+    margin: 20px 20px 20px 20px; /*cambiar el tamaño de la imagen xd*/
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.contenido-superior {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+.foto-dino {
+    flex: 0 0 65%; /* Fija el ancho de la columna de la izquierda */
+}
+
+.nombre {
+    text-align: center;
+    font-size: 80px;
+    width: 100%;
+    margin-bottom: 30px;
+    color: #F9B317;
+    line-height: 1.2;
+}
+
+.foto-dino img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.descripcion {
+    color: white;
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 0.95rem;
+}
+
+.descripcion p {
+    margin-bottom: 15px;
+}
+
+/*acordeon*/
+.acordeon-vertical {
+    flex: 1; /* Que use el espacio restante a la derecha */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contenedor-botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    width: 100%;
+    margin: 20px;
+}
+
+.boton1 {
+    width: 220px;
+    height: 60px;
+    background-color: #380707;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.boton2 {
+    width: 220px;
+    height: 60px;
+    background-color:#114d71;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+details { /*botones acordeon*/
+    width: 620px;
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid #380707;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+summary {
+    padding: 35px 20px;
+    text-align: center;
+    color: #F9B317;
+    font-weight: bold;
+    font-size: 1.5rem;
+    list-style: none;
+    outline: none;
+}
+
+/* Quitar flecha en navegadores tipo Safari */
+summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Efecto al pasar el mouse por el botón */
+summary:hover {
+    background-color: #1970a3;
+}
+
+
+.bloque-gris {
+    background-color: #360db217;
+    color: white;
+    padding: 25px;
+    border-top: 2px solid #F9B317; /* Línea divisoria dorada */
+    cursor: default; /* Para que el contenido no parezca clickeable */
+}
+
+.bloque-gris p, .bloque-gris li {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Animación suave al abrir */
+details[open] .bloque-gris {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+.boton1 h3, .boton2 h3 {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.boton1:hover {
+    background-color: #721c1c;
+}
+
+.boton2:hover {
+    background-color: #1970a3;
+}
+
+.boton1 a, .boton2 a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
